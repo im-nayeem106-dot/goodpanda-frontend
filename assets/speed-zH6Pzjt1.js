@@ -1,0 +1,1 @@
+const a={LIGHTNING:{label:"Lightning",tone:"danger",rank:0},PRIORITY:{label:"Priority",tone:"warning",rank:1},STANDARD:{label:"Standard",tone:"neutral",rank:2}},t=e=>a[e]||a.STANDARD,r=(e,n)=>t(e.deliverySpeed).rank-t(n.deliverySpeed).rank||new Date(e.createdAt)-new Date(n.createdAt);export{r as b,t as s};
